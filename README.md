@@ -1,5 +1,7 @@
 # Toki - Discord Bot
 
+<img src="assets/toki.png" width="128" alt="Toki App 頭像">
+
 Toki 是一款由 LLM 驅動、在本機運行的實驗性 Discord 機器人。它把模型、工具和管理介面整合在同一個 Windows 應用程式，透過 Harness 組織處理流程，按任務調用對應的 Skill。
 
 ## 功能
@@ -27,3 +29,5 @@ Toki 是一款由 LLM 驅動、在本機運行的實驗性 Discord 機器人。�
 ## 授權
 
 Toki 自有內容採用 [PolyForm Noncommercial 1.0.0](LICENSE.md)，供非商業用途使用。第三方元件適用各自的授權。
+
+Windows 發行版隨附的元件、版本及授權原文，請見[第三方授權清單](THIRD_PARTY_NOTICES.md)。
