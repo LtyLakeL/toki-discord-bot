@@ -18,6 +18,12 @@ Toki 是一款由 LLM 驅動、在本機運行的實驗性 Discord 機器人。�
 
 這是目前的開發及最低支援配置。首次設定會依啟用的功能下載所需模型和執行環境，並需要自備 Discord Bot Token。
 
+## 安裝
+
+從 [Releases](https://github.com/LtyLakeL/toki-discord-bot/releases/latest) 下載並執行 Windows 安裝 EXE。開啟 Toki 後，在「設定 → Discord」填入 Bot Token，再依「安裝」頁提示準備所需模型。
+
+如安裝程式提示缺少執行階段，請先安裝 [Microsoft Visual C++ x64 Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist/)。R 統計使用本機已安裝的 R。需要螢幕輸入時，可按 **Win + Ctrl + O** 開啟 [Windows 內建的螢幕小鍵盤](https://support.microsoft.com/en-gb/accessibility/windows/windows-keyboard-shortcuts-for-accessibility)。
+
 ## 授權
 
 Toki 自有內容採用 [PolyForm Noncommercial 1.0.0](LICENSE.md)，供非商業用途使用。第三方元件適用各自的授權。
