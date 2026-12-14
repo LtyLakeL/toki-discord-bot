@@ -7,7 +7,7 @@ Toki 是一款由 LLM 驅動、在本機運行的實驗性 Discord 機器人。�
 ## 功能
 
 - **圖片與影片製作**，可從文字構思或參考圖片開始。
-- **對話記憶圖書館**，分頁查閱訊息、筆記、每日摘要與頻道摘要。可篩選清單、反白關鍵字、調整字級並閱讀全文。
+- **對話記憶圖書館**，預設搜尋所選伺服器全部已索引的訊息，可切換至近期、依相關度或日期排序，並逐頁查閱。另有筆記、每日摘要與頻道摘要。可篩選清單、反白關鍵字、調整字級並閱讀全文。
 - **PDF 閱讀**，由 Toki 依文字座標重建行序、雙欄和有框線的表格。掃描頁交給本機視覺模型辨識。複雜的合併儲存格或直排文字仍建議核對原頁。
 - **R 統計模組**，透過本機 R 執行統計分析，例如整理頻道訊息量。
 - **Discord 行動**，可依權限在確認後建立頻道、操作討論串、管理投票等。
@@ -33,7 +33,7 @@ Toki 是一款由 LLM 驅動、在本機運行的實驗性 Discord 機器人。�
 
 ### 版本說明
 
-[0.53.0-release](https://github.com/LtyLakeL/toki-discord-bot/releases/tag/v0.53.0-release) 沿用 0.52.3 的工具及 Python 安裝檔簽章驗證，加入上述閱讀、輸入與統計功能。舊版仍可在 [0.52.3](https://github.com/LtyLakeL/toki-discord-bot/releases/tag/v0.52.3) 下載。
+[0.53.1-release](https://github.com/LtyLakeL/toki-discord-bot/releases/tag/v0.53.1-release) 的圖書館與 Discord 關鍵字搜尋預設涵蓋全部已索引日期。即使近期有相符訊息，也會一併查找更早的紀錄。Discord 仍依讀取權限及指定日期篩選，已遺忘的訊息不會出現在結果中。背景摘要沿用原有天數設定。上一版可從 [0.53.0-release](https://github.com/LtyLakeL/toki-discord-bot/releases/tag/v0.53.0-release) 下載。
 
 ## 授權
 
