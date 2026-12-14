@@ -33,7 +33,9 @@ Toki 是一款由 LLM 驅動、在本機運行的實驗性 Discord 機器人。�
 
 ### 版本說明
 
-[0.53.1-release](https://github.com/LtyLakeL/toki-discord-bot/releases/tag/v0.53.1-release) 的圖書館與 Discord 關鍵字搜尋預設涵蓋全部已索引日期。即使近期有相符訊息，也會一併查找更早的紀錄。Discord 仍依讀取權限及指定日期篩選，已遺忘的訊息不會出現在結果中。背景摘要沿用原有天數設定。上一版可從 [0.53.0-release](https://github.com/LtyLakeL/toki-discord-bot/releases/tag/v0.53.0-release) 下載。
+[0.53.2-release](https://github.com/LtyLakeL/toki-discord-bot/releases/tag/v0.53.2-release) 修正了「最早」和「最新」訊息的查找順序。Toki 會按時間排列全部符合條件的已收錄訊息，再挑出有權讀取的結果。已遺忘的訊息會排除。直接詢問日期時，Toki 使用執行電腦的本機時區。
+
+可以試試「請查本伺服器圖書館，找出含有『讀書會』的最早和最新訊息，只回傳這兩個日期」。加上「本頻道」可限制範圍。上一版可從 [0.53.1-release](https://github.com/LtyLakeL/toki-discord-bot/releases/tag/v0.53.1-release) 下載。
 
 ## 授權
 
