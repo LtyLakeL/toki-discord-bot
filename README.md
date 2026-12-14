@@ -33,6 +33,8 @@ Toki 是一款由 LLM 驅動、在本機運行的實驗性 Discord 機器人。�
 
 ### 版本說明
 
+[0.53.5-release](https://github.com/LtyLakeL/toki-discord-bot/releases/tag/v0.53.5-release) 修正左側導覽列的 `End` 鍵。現在只會跳到最後一個可見頁面。「Skill 活動」隱藏時會停在「儲存」。設定頁搜尋後也會略過被篩掉的項目，沒有結果時保留原頁。
+
 [0.53.4-release](https://github.com/LtyLakeL/toki-discord-bot/releases/tag/v0.53.4-release) 修正「總覽」的可搜尋訊息數。現在兩頁共用同一份統計，「可搜尋訊息」與「儲存」的「全文索引訊息」數字一致。空白、只有附件或已遺忘的訊息不會增加待索引數。按「儲存」的「重新整理用量」可一起更新兩頁，無須重建索引。
 
 [0.53.3-release](https://github.com/LtyLakeL/toki-discord-bot/releases/tag/v0.53.3-release) 更新了「儲存」頁面。可直接查看所有伺服器的封存日期、訊息數、全文索引、有效筆記和頻道事件。只有附件、沒有文字的訊息也可能被封存，因此封存訊息數與全文索引訊息數可能不同。
