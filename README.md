@@ -31,7 +31,17 @@ Toki 是一款由 LLM 驅動、在本機運行的實驗性 Discord 機器人。�
 
 點選主視窗或設定中的文字欄位，按「螢幕鍵盤」或 **Ctrl + Alt + K** 輸入英文、數字、符號和常用中文字。鍵盤只在開啟它的 Toki 視窗中輸入，完整中文輸入請搭配系統輸入法。
 
+### 動畫截圖搜尋
+
+直接附上一張動畫截圖，輸入 `@Toki 上網找動畫來源`，會使用 [trace.moe](https://github.com/soruly/trace.moe-api/blob/master/swagger.yaml) 查找作品、集數與時間。說「@Toki 幫我找找看」或「@Toki 你知道他是誰」會先問「你要不要上網查？」。只有原提問者能在兩分鐘內按鈕確認。按「不用」、逾時、修改指令或撤下圖片都不會送出。候選結果方便核對動畫出處，無法確認人物身分。
+
+只接受單張直接附件，上限 20 MB、4,000 萬像素。PNG、JPEG、WebP、GIF 及 BMP 會取第一幀，轉成最長邊 1,024 像素以內的 JPEG。服務方會看見圖片內容，不會收到檔名、Discord 連結或對話。查詢失敗不會自動重送或改用其他服務。
+
+「設定 → 網頁 → 允許使用 trace.moe 查動畫截圖」可關閉此功能。預設開啟，沿用舊版已明確關閉的選擇。還需開啟網頁搜尋及 Discord 工具，受身分組與頻道權限限制。「僅限指定網站」模式不使用此服務。無需設定 Google API 金鑰。
+
 ### 版本說明
+
+[0.55.0-release](https://github.com/LtyLakeL/toki-discord-bot/releases/tag/v0.55.0-release) 加入 trace.moe 動畫截圖查詢。比對結果依相似度排序，每部作品只顯示最接近的一筆，支援特別篇與多集資料。
 
 [0.53.5-release](https://github.com/LtyLakeL/toki-discord-bot/releases/tag/v0.53.5-release) 修正左側導覽列的 `End` 鍵。現在只會跳到最後一個可見頁面。「Skill 活動」隱藏時會停在「儲存」。設定頁搜尋後也會略過被篩掉的項目，沒有結果時保留原頁。
 
