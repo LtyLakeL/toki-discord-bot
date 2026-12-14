@@ -1,6 +1,6 @@
 # 第三方軟體授權
 
-本清單對應 [Toki 0.53.0-release Windows 發行版](https://github.com/LtyLakeL/toki-discord-bot/releases/tag/v0.53.0-release) 的實際封裝。也可下載[完整授權 ZIP](https://github.com/LtyLakeL/toki-discord-bot/releases/download/v0.53.0-release/Toki-0.53.0-release-Licenses.zip)。
+本清單對應 [Toki 0.53.1-release Windows 發行版](https://github.com/LtyLakeL/toki-discord-bot/releases/tag/v0.53.1-release) 的實際封裝。也可下載[完整授權 ZIP](https://github.com/LtyLakeL/toki-discord-bot/releases/download/v0.53.1-release/Toki-0.53.1-release-Licenses.zip)。
 
 本發行包的 Toki 自有內容採用 [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0)。第三方軟體依各自的授權提供。授權全文及權利人聲明收錄於 [Licenses](Licenses/)。
 
