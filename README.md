@@ -33,9 +33,13 @@ Toki 是一款由 LLM 驅動、在本機運行的實驗性 Discord 機器人。�
 
 ### 版本說明
 
+[0.53.3-release](https://github.com/LtyLakeL/toki-discord-bot/releases/tag/v0.53.3-release) 更新了「儲存」頁面。可直接查看所有伺服器的封存日期、訊息數、全文索引、有效筆記和頻道事件。只有附件、沒有文字的訊息也可能被封存，因此封存訊息數與全文索引訊息數可能不同。
+
+磁碟用量按主資料庫、圖片與文件、模型與執行環境、快取及其他檔案分列，範圍限於目前的資料目錄。按「資料位置與搬移」可查看各類別的路徑。單獨搬移訊息封存時，筆記、全文索引和附件檔仍留在原目錄。完整備份在「設定 › 儲存」。
+
 [0.53.2-release](https://github.com/LtyLakeL/toki-discord-bot/releases/tag/v0.53.2-release) 修正了「最早」和「最新」訊息的查找順序。Toki 會按時間排列全部符合條件的已收錄訊息，再挑出有權讀取的結果。已遺忘的訊息會排除。直接詢問日期時，Toki 使用執行電腦的本機時區。
 
-可以試試「請查本伺服器圖書館，找出含有『讀書會』的最早和最新訊息，只回傳這兩個日期」。加上「本頻道」可限制範圍。上一版可從 [0.53.1-release](https://github.com/LtyLakeL/toki-discord-bot/releases/tag/v0.53.1-release) 下載。
+可以試試「請查本伺服器圖書館，找出含有『讀書會』的最早和最新訊息，只回傳這兩個日期」。加上「本頻道」可限制範圍。[更早版本](https://github.com/LtyLakeL/toki-discord-bot/releases)
 
 ## 授權
 
