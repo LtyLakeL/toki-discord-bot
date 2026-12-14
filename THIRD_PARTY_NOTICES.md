@@ -1,6 +1,6 @@
 # 第三方軟體授權
 
-本清單對應 [Toki 0.52.3 Windows 發行版](https://github.com/LtyLakeL/toki-discord-bot/releases/tag/v0.52.3) 的實際封裝。也可下載[完整授權 ZIP](https://github.com/LtyLakeL/toki-discord-bot/releases/download/v0.52.3/Toki-0.52.3-Licenses.zip)。
+本清單對應 [Toki 0.53.0-release Windows 發行版](https://github.com/LtyLakeL/toki-discord-bot/releases/tag/v0.53.0-release) 的實際封裝。也可下載[完整授權 ZIP](https://github.com/LtyLakeL/toki-discord-bot/releases/download/v0.53.0-release/Toki-0.53.0-release-Licenses.zip)。
 
 本發行包的 Toki 自有內容採用 [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0)。第三方軟體依各自的授權提供。授權全文及權利人聲明收錄於 [Licenses](Licenses/)。
 
@@ -69,7 +69,6 @@ Toki 以 GNU LGPL 第 3 版的條件使用隨附的 Qt 6.10.1、PySide6 6.10.1 �
 | openpyxl | 3.1.5 | MIT | [授權檔](Licenses/openpyxl-3.1.5) · [原始碼與發行檔](https://pypi.org/project/openpyxl/3.1.5/#files) |
 | packaging | 26.4 | Apache-2.0 OR BSD-2-Clause | [授權檔](Licenses/packaging-26.4) · [原始碼與發行檔](https://pypi.org/project/packaging/26.4/#files) |
 | pdfminer.six | 20251230 | MIT | [授權檔](Licenses/pdfminer-six-20251230) · [原始碼與發行檔](https://pypi.org/project/pdfminer-six/20251230/#files) |
-| pdfplumber | 0.11.9 | MIT License | [授權檔](Licenses/pdfplumber-0.11.9) · [原始碼與發行檔](https://pypi.org/project/pdfplumber/0.11.9/#files) |
 | pillow | 11.3.0 | MIT-CMU | [授權檔](Licenses/pillow-11.3.0) · [原始碼與發行檔](https://pypi.org/project/pillow/11.3.0/#files) |
 | primp | 2.0.2 | MIT License | [授權檔](Licenses/primp-2.0.2) · [原始碼與發行檔](https://pypi.org/project/primp/2.0.2/#files) |
 | propcache | 0.5.4 | Apache-2.0 | [授權檔](Licenses/propcache-0.5.4) · [原始碼與發行檔](https://pypi.org/project/propcache/0.5.4/#files) |

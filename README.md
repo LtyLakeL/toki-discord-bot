@@ -7,7 +7,8 @@ Toki 是一款由 LLM 驅動、在本機運行的實驗性 Discord 機器人。�
 ## 功能
 
 - **圖片與影片製作**，可從文字構思或參考圖片開始。
-- **對話記憶圖書館**，收錄指定頻道的對話，供後續搜尋及回覆時引用。
+- **對話記憶圖書館**，分頁查閱訊息、筆記、每日摘要與頻道摘要。可篩選清單、反白關鍵字、調整字級並閱讀全文。
+- **PDF 閱讀**，由 Toki 依文字座標重建行序、雙欄和有框線的表格。掃描頁交給本機視覺模型辨識。複雜的合併儲存格或直排文字仍建議核對原頁。
 - **R 統計模組**，透過本機 R 執行統計分析，例如整理頻道訊息量。
 - **Discord 行動**，可依權限在確認後建立頻道、操作討論串、管理投票等。
 - **回覆風格**，可載入自備的 LoRA。作者以個人資料訓練的 LoRA 僅供私人使用。
@@ -24,7 +25,15 @@ Toki 是一款由 LLM 驅動、在本機運行的實驗性 Discord 機器人。�
 
 從 [Releases](https://github.com/LtyLakeL/toki-discord-bot/releases/latest) 下載並執行 Windows 安裝 EXE。開啟 Toki 後，在「設定 → Discord」填入 Bot Token，再依「安裝」頁提示準備所需模型。
 
-如安裝程式提示缺少執行階段，請先安裝 [Microsoft Visual C++ x64 Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist/)。R 統計使用本機已安裝的 R。需要螢幕輸入時，可按 **Win + Ctrl + O** 開啟 [Windows 內建的螢幕小鍵盤](https://support.microsoft.com/en-gb/accessibility/windows/windows-keyboard-shortcuts-for-accessibility)。
+如安裝程式提示缺少執行階段，請先安裝 [Microsoft Visual C++ x64 Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist/)。
+
+在「安裝」頁按「檢查／安裝 R」可驗證本機 Rscript。若找不到 R，確認後才會下載並核對 [CRAN 的 Windows 安裝檔](https://cran.r-project.org/bin/windows/base/)。R 是選用元件，只執行固定的統計程式。可以問 Toki「你可以使用 R 統計工具嗎？」或「用 R 統計這個頻道最近七天的訊息量」。
+
+點選主視窗或設定中的文字欄位，按「螢幕鍵盤」或 **Ctrl + Alt + K** 輸入英文、數字、符號和常用中文字。鍵盤只在開啟它的 Toki 視窗中輸入，完整中文輸入請搭配系統輸入法。
+
+### 版本說明
+
+[0.53.0-release](https://github.com/LtyLakeL/toki-discord-bot/releases/tag/v0.53.0-release) 沿用 0.52.3 的工具及 Python 安裝檔簽章驗證，加入上述閱讀、輸入與統計功能。舊版仍可在 [0.52.3](https://github.com/LtyLakeL/toki-discord-bot/releases/tag/v0.52.3) 下載。
 
 ## 授權
 
