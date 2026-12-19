@@ -27,7 +27,7 @@ Toki 是一款由 LLM 驅動、在本機運行的實驗性 Discord 機器人。�
 
 如安裝程式提示缺少執行階段，請先安裝 [Microsoft Visual C++ x64 Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist/)。
 
-在「安裝」頁按「檢查／安裝 R」可驗證本機 Rscript。若找不到 R，確認後才會下載並核對 [CRAN 的 Windows 安裝檔](https://cran.r-project.org/bin/windows/base/)。R 是選用元件，只執行固定的統計程式。可以問 Toki「你可以使用 R 統計工具嗎？」或「用 R 統計這個頻道最近七天的訊息量」。
+「安裝」會自動驗證本機 Rscript，並在元件清單顯示試算結果。Windows 首次安裝若缺少 R，確認後才會下載並核對 [CRAN 的 Windows 安裝檔](https://cran.r-project.org/bin/windows/base/)。R 是選用元件，只執行固定的統計程式。可以問 Toki「你可以使用 R 統計工具嗎？」或「用 R 統計這個頻道最近七天的訊息量」。
 
 點選主視窗或設定中的文字欄位，按「螢幕鍵盤」或 **Ctrl + Alt + K** 輸入英文、數字、符號和常用中文字。鍵盤只在開啟它的 Toki 視窗中輸入，完整中文輸入請搭配系統輸入法。
 
@@ -52,6 +52,11 @@ Toki 是一款由 LLM 驅動、在本機運行的實驗性 Discord 機器人。�
 
 例如，關閉圖片收錄並保留文件收錄時，同一則訊息裡的照片會略過，PDF 仍可依設定收錄。關閉收錄不會刪除已封存的訊息或既有附件。動漫截圖搜尋的上傳確認由「設定 → Skills → 圖片搜尋」另行控制。
 
+### 0.58.1 · 統一安裝與檢查
+
+- R 統計工具併入「安裝」頁的環境檢查，直接在元件清單顯示六項試算的結果。首次設定若缺少 R，會先詢問是否安裝。略過後可用「重新執行環境安裝與檢查」再試。
+- 移除 Qwen4 MTP 1207 滑桿、提示和草稿模型的下載與啟動流程。升級會清除相關舊設定，保留既有模型檔、Muse 常駐容量與智慧常駐選項。
+
 ### 0.58 · 長文件、圖像與短片
 
 - 主模型採用 Muse Glimmer 1.5 30B IQ3_S。「安裝」頁統一準備模型、視覺投影器和影片解碼工具，並檢查文字、圖片及短片輸入。舊版升級後請先執行一次檢查。
@@ -62,7 +67,7 @@ Toki 是一款由 LLM 驅動、在本機運行的實驗性 Discord 機器人。�
 - 直接提及且仍在排隊的普通要求，可在 Discord 原地編輯文字。有需要時可另發「@Toki 更正」並寫下改動。編輯舊訊息不會自動重做已完成的工作。
 - 調整用語判斷，避免把描述影片或要求動畫風插畫當作製片指令。指定網址時優先讀取該頁，減少多餘搜尋。
 
-[下載 0.58 Windows 安裝程式](https://github.com/LtyLakeL/toki-discord-bot/releases/tag/v0.58-release)
+[下載 0.58.1 Windows 安裝程式](https://github.com/LtyLakeL/toki-discord-bot/releases/tag/v0.58.1-release)
 
 ### 版本說明
 
