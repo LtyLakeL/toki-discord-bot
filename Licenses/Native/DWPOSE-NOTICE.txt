@@ -1,7 +1,7 @@
 DWPose OpenCV preprocessing/inference helpers
 Copyright IDEA-Research DWPose authors.
 Upstream: https://github.com/IDEA-Research/DWPose/tree/d1d465662312911017d76ad05380dc0cb69a1e3d
-Files: dwpose_detector.py, dwpose_pose.py (header added; owned wrapper bounds candidates).
+Files: dwpose_pose.py (header added), toki/pose_hands.py (adapted OpenPose rendering, person boxes and hand confidence checks).
 
                                  Apache License
                            Version 2.0, January 2004
