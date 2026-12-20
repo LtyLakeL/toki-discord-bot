@@ -1,6 +1,6 @@
 # 第三方軟體授權
 
-本清單對應 [Toki 0.58-release Windows 發行版](https://github.com/LtyLakeL/toki-discord-bot/releases/tag/v0.58-release) 的實際封裝。也可下載[完整授權 ZIP](https://github.com/LtyLakeL/toki-discord-bot/releases/download/v0.58-release/Toki-0.58-release-Licenses.zip)。
+本清單對應 [Toki 0.60.1-release Windows 發行版](https://github.com/LtyLakeL/toki-discord-bot/releases/tag/v0.60.1-release) 的實際封裝。也可下載[完整授權 ZIP](https://github.com/LtyLakeL/toki-discord-bot/releases/download/v0.60.1-release/Toki-0.60.1-release-Licenses.zip)。
 
 本發行包的 Toki 自有內容採用 [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0)。第三方軟體依各自的授權提供。授權全文及權利人聲明收錄於 [Licenses](Licenses/)。
 
@@ -35,6 +35,11 @@ Toki 以 GNU LGPL 第 3 版的條件使用隨附的 Qt 6.10.1、PySide6 6.10.1 �
 ## 其他隨附程式
 
 視覺處理輔助程式的第三方聲明收錄於 [原生與輔助元件授權目錄](Licenses/Native/)。
+
+- 姿勢與手部關節估算使用 [IDEA-Research DWPose](https://github.com/IDEA-Research/DWPose/tree/d1d465662312911017d76ad05380dc0cb69a1e3d) 的推論程式。Toki 調整了人物框、骨架繪製和手部信心檢查。作者聲明、MMPose 致謝及 Apache 2.0 全文見 [DWPOSE-NOTICE.txt](Licenses/Native/DWPOSE-NOTICE.txt)。
+- 人體偵測、姿勢備援和線稿處理分別取自 [OpenCV Zoo](https://github.com/opencv/opencv_zoo/tree/47534e27c9851bb1128ccc0102f1145e27f23f98) 與 [controlnet_aux](https://github.com/huggingface/controlnet_aux/tree/b1aac318b15c4e65a21bc516dc236ad4bf593d46)。請參閱[修改與來源說明](Licenses/Native/control-preprocessors-NOTICE.md)及 [Apache 2.0 授權](Licenses/Native/control-preprocessors-LICENSE.txt)。
+- 圖片控制程式參照 [VideoX-Fun 的 Qwen-Image 2.1 控制分支](https://github.com/aigc-apps/VideoX-Fun/blob/4b7b640/videox_fun/models/qwenimage21_transformer2d_control.py)，以 [Diffusers](Licenses/Native/diffusers-LICENSE.txt) 實作。Toki 在載入時量化控制權重。
+- 安裝包不含模型權重。啟用相關功能時，設定程式會分開下載 [DWPose](https://huggingface.co/yzd-v/DWPose/tree/1a7144101628d69ee7a3768d1ee3a094070dc388) 與 [Qwen-Image 2.1 Fun ControlNet-Union](https://huggingface.co/alibaba-pai/Qwen-Image-2.1-Fun-Controlnet-Union/tree/8a4702014d4dabb5f896fcba917e2ee0a961465f)，模型各自適用其上游條款。
 
 下表依發行包內實際封裝的 Python 套件列出版本、授權與下載原始碼的位置。取用對應原始碼時，可在各版本的 **Download files** 下載 **Source Distribution**。MPL 元件包括 certifi 與 tqdm，對應原始碼版本亦列於表內。
 
