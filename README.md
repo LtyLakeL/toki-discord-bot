@@ -2,7 +2,7 @@
 
 <img src="assets/toki.png" width="108" alt="Toki App 頭像" align="right">
 
-Toki 是在 Windows 本機執行的實驗性 Discord 機器人。你可以在頻道裡請它回查對話、讀文件、上網找資料、分析數據，或用文字和參考圖製作圖片與短片。
+Toki 是一站式部署、在 Windows 本機執行的實驗性 Discord 機器人。你可以在頻道裡請它回查對話、讀文件、上網找資料、分析數據，或用文字和參考圖製作圖片與短片，不需要手動配置麻煩的環境。
 
 **[下載 Windows x64 安裝程式](https://github.com/LtyLakeL/toki-discord-bot/releases/download/v0.60.2-release/Toki-0.60.2-release-Setup.exe)**
 
